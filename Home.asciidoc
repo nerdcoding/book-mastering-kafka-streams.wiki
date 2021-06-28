@@ -4,6 +4,7 @@
 
 Asynchrounous publish/subscribe communication model
 
+[[images/01-communication-model.PNG]]
 
 
 
