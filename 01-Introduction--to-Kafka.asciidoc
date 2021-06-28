@@ -1,5 +1,3 @@
-== Introduction  to Kafka
-
 === Communication Model
 
 Asynchrounous publish/subscribe communication model
