@@ -1,0 +1,24 @@
+== Introduction  to Kafka
+
+=== Communication Model
+
+Asynchrounous publish/subscribe communication model
+
+file:///home/tobias/01.png
+
+
+=== Topics and Partitions
+
+Ein Topic kann in mehrere Partitionen unterteilt werden, wodurch eine parallel Abarbeitung von Events möglich wird. Innerhalb einer Partition ist ein Ordering garantiert. Ein globales Ordering auf Topic-Level wird nicht unterstützt. 
+
+Innerhalb einer `Consumer Group` kann nur ein Consumer aus einer bestimmten Partition konsumieren. Wenn die Last über N Consumer verteilt werden soll, werden auch N Partitionen benötigt.  Jeder Consumer in einer Consumer Group erhaelt ein `Partition Assignment`. Dadurch hat Kafka die Möglichkeit Last auf die Consumer zu verteilen (→ Group Coordinator) und bei Ausfall eines Consumers ein Reassignment durchzuführen. 
+
+=== Events
+
+Key-/Value-Paar mit Zeitstempel
+
+
+
+
+
+
