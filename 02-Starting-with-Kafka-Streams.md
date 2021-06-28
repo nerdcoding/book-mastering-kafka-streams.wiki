@@ -2,7 +2,7 @@
 
 Eine Kafka Streams Applikation besteht aus einer so genannten Processor Topology. Diese ist strukturiert in einen Direct Acyclic Graph (DAG) und besteht aus drei Komponenten:
 
-images::images/04-topology.png[]
+image::images/04-topology.png[]
 
 === Task and Stream Threads
 
