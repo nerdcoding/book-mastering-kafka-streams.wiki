@@ -1,11 +1,8 @@
-== Introduction  to Kafka
-
 === Communication Model
 
 Asynchrounous publish/subscribe communication model
 
-[[images/01-communication-model.PNG]]
-
+image::images/01-communication-model.png[]
 
 
 === Topics and Partitions
@@ -14,12 +11,18 @@ Ein Topic kann in mehrere Partitionen unterteilt werden, wodurch eine parallel A
 
 Innerhalb einer `Consumer Group` kann nur ein Consumer aus einer bestimmten Partition konsumieren. Wenn die Last über N Consumer verteilt werden soll, werden auch N Partitionen benötigt.  Jeder Consumer in einer Consumer Group erhaelt ein `Partition Assignment`. Dadurch hat Kafka die Möglichkeit Last auf die Consumer zu verteilen (→ Group Coordinator) und bei Ausfall eines Consumers ein Reassignment durchzuführen. 
 
+
 === Events
 
 Key-/Value-Paar mit Zeitstempel
 
+image::images/02-event.png[]
 
 
+=== Cluster and Brokers
 
+Kafka kann als ein Cluster betrieben werden, der sich über mehrere Maschinen verteilt: so genannte `Broker`. Hierbei können Topics über mehrere Broker repliziert werden, was die Ausfallwahrscheinlichkeit erhöht. 
+
+image::images/03-partition-and-broker.png[]
 
 
