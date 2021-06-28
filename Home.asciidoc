@@ -4,7 +4,7 @@
 
 Asynchrounous publish/subscribe communication model
 
-file:///home/tobias/01.png
+
 
 
 === Topics and Partitions
