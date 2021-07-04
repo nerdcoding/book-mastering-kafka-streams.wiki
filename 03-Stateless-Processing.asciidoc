@@ -1,0 +1,17 @@
+=== Stateless Processing
+
+In einer zustandslosen Applikation wird jedes Event unabhängig verarbeitet. Es gibt keine Abhängigkeit zwischen Events.
+Hierbei wird ausschließlich mit Stream Views (→ `Kstream`) gearbeitet. Operationen in einer  zustandslosen Applikation
+können folgende sein:
+
+* Source Process: `Kstream`
+** Verknüpft mit einer Topic.
+** Verknüpft mit einem Serdes (Serialization/Deserialization des Events).
+* Filtering Data
+** Einen Teil der Events herausfiltern.
+* MappingData
+** Ein Eingangs-Event in ein Ausgangs-Event mappen.
+* Branching Data
+** Einen Stream aufteilen.
+* Merging Streams
+** Mehrere Eingangs-Streams zu einem Ausgangs-Stream verknüpfen (Gegenteil von Branch).
